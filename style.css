@@ -1,0 +1,164 @@
+:root {
+    --bg-color: #212121;
+    --card-bg: #9e7a56;
+    --text-primary: #ffffff;
+    --text-secondary: #9e9e9e;
+    --accent-blue: #2952b3;
+    --accent-blue-hover: #1e3d8a;
+    --result-color: #6c8eff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    background-color: var(--card-bg);
+    width: 100%;
+    max-width: 600px;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.game-header {
+    text-align: center;
+}
+
+.game-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color:#212121;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+}
+
+.score-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.score-label {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: black;
+}
+
+.score-value {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: black;
+}
+
+.game-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+}
+
+.result-message {
+    color:beige;
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.matchup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.hand {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.player-hand {
+    transform: scaleX(-1);
+}
+
+.versus {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: whitesmoke;
+}
+
+.instruction {
+    color:cornsilk;
+    font-size: 0.9rem;
+}
+
+.game-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.game-controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.btn-action {
+    flex: 1;
+    background-color: var(--accent-blue);
+    color: white;
+    border: none;
+    padding: 14px 0;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.btn-action:hover {
+    background-color: var(--accent-blue-hover);
+}
+
+.btn-reset-bottom {
+    background:#b45177;
+    border: 2px solid var(--text-secondary);
+    color: var(--text-primary);
+    padding: 12px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.btn-reset-bottom:hover {
+    border-color: var(--text-primary);
+}
+
+@media (max-width: 480px) {
+    .game-controls {
+        flex-direction: column;
+    }
+}

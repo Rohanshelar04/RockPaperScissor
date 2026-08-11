@@ -1,0 +1,54 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+        <header class="game-header">
+            <h1 class="game-title">Rock Paper Scissors</h1>
+        </header>
+
+        <section class="scoreboard">
+            <div class="score-card">
+                <span class="score-label">PLAYER SCORE:</span>
+                <span class="score-value" id="player-score">0</span>
+            </div>
+            <div class="score-card">
+                <span class="score-label">COMPUTER SCORE:</span>
+                <span class="score-value" id="computer-score">0</span>
+            </div>
+        </section>
+
+        <section class="game-display">
+            <h2 class="result-message" id="result-message"></h2>
+
+            <div class="matchup">
+                <img id="player-hand" class="hand" src="./icons/Stone.png" alt="Player Hand">
+                <span class="versus">vs</span>
+                <img id="computer-hand" class="hand" src="./icons/Stone.png" alt="Computer Hand">
+             
+            </div>
+
+            <p class="instruction">Choose your move: rock, paper or scissors?</p>
+        </section>
+
+        <footer class="game-footer">
+            <div class="game-controls" id="controls">
+                <button class="btn-action" id="rock">ROCK</button>
+                <button class="btn-action" id="paper">PAPER</button>
+                <button class="btn-action" id="scissor">SCISSORS</button>
+            </div>
+
+            <button class="btn-reset-bottom" id="reset">RESET</button>
+        </footer>
+    </main>
+
+    <script src="./first.js"></script>
+
+
+
+</body>
+</html>
